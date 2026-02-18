@@ -1,0 +1,7 @@
+{
+  "name": "Gignite.io - Portable Financial Identity for Gig Workers",
+  "description": "A micro-SaaS platform that enables gig workers to build a portable financial identity and access flexible, revenue-based BNPL financing by merging gig-income verification with AI-driven underwriting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
